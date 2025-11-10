@@ -1,0 +1,23 @@
+{
+  "name": "tcp-chat-server",
+  "version": "1.0.0",
+  "description": "Simple TCP chat server using Node.js standard library",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "server": "node server.js",
+    "client": "node client.js",
+    "test": "bash test-chat.sh",
+    "verify": "node verify.js"
+  },
+  "keywords": [
+    "chat",
+    "tcp",
+    "socket"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "-": "^0.0.1"
+  }
+}
